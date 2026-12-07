@@ -22,7 +22,7 @@
     "@tauri-apps/plugin-notification": "^2",
     "@tauri-apps/plugin-shell": "^2",
     "@tauri-apps/plugin-sql": "^2",
-    "@uiw/react-md-editor": "^4.0.11",
+    "@uiw/react-md-editor": "^4.2.6",
     "react": "^19.2.0",
     "react-dom": "^19.2.4",
     "react-router-dom": "^7.18.7"
